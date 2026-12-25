@@ -452,125 +452,208 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "name": "PURE DIVE 純潛水",
-  "alternateName": "PUREDIVE",
-  "description": "台灣東北角潛水、墾丁潛水專業基地。基隆潛水、台灣南部潛水首選，提供 PADI & SDI 潛水課程、體驗潛水、岸潛船潛夜潛、潛旅與背包房",
-  "url": "https://www.pure-dive.com",
-  "telephone": "",
-  "email": "puredive@gmail.com",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "正榮街59-1號",
-    "addressLocality": "基隆市",
-    "addressRegion": "台灣",
-    "postalCode": "202",
-    "addressCountry": "TW"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 25.1458656,
-    "longitude": 121.7621899
-  },
-  "openingHoursSpecification": {
-    "@type": "OpeningHoursSpecification",
-    "dayOfWeek": [
-      "Monday",
-      "Tuesday",
-      "Wednesday",
-      "Thursday",
-      "Friday",
-      "Saturday",
-      "Sunday"
-    ],
-    "opens": "09:00",
-    "closes": "18:00"
-  },
-  "sameAs": [
-    "https://www.instagram.com/pure_dive",
-    "https://www.facebook.com/p/%E7%B4%94%E6%BD%9B%E6%B0%B4Pure-dive-100091624269732/"
-  ],
-  "hasOfferCatalog": {
-    "@type": "OfferCatalog",
-    "name": "潛水課程與服務",
-    "itemListElement": [
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "PADI 潛水課程",
-          "description": "包含開放水域潛水員、進階開放水域潛水員等認證課程"
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.pure-dive.com/#organization",
+      "name": "PURE DIVE 純潛水",
+      "alternateName": "PUREDIVE",
+      "description": "台灣東北角潛水、墾丁潛水專業基地。基隆潛水、台灣南部潛水首選，提供 PADI & SDI 潛水課程、體驗潛水、岸潛船潛夜潛、潛旅與背包房",
+      "url": "https://www.pure-dive.com",
+      "logo": "https://www.pure-dive.com/images/logo.png",
+      "email": "puredive.ocean@gmail.com",
+      "sameAs": [
+        "https://www.instagram.com/pure_dive",
+        "https://www.facebook.com/p/%E7%B4%94%E6%BD%9B%E6%B0%B4Pure-dive-100091624269732/"
+      ],
+      "areaServed": [
+        {
+          "@type": "Place",
+          "name": "台灣東北角",
+          "alternateName": "Northeast Taiwan"
+        },
+        {
+          "@type": "Place",
+          "name": "台灣北部",
+          "alternateName": "Northern Taiwan"
+        },
+        {
+          "@type": "Place",
+          "name": "基隆",
+          "alternateName": "Keelung"
+        },
+        {
+          "@type": "Place",
+          "name": "台灣墾丁",
+          "alternateName": "Kenting Taiwan"
+        },
+        {
+          "@type": "Place",
+          "name": "台灣南部",
+          "alternateName": "Southern Taiwan"
         }
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "SDI 潛水課程",
-          "description": "國際認可的 SDI 水肺潛水認證課程"
-        }
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "體驗潛水",
-          "description": "適合初學者的體驗潛水活動"
-        }
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "岸潛 & 船潛",
-          "description": "東北角岸潛與船潛活動"
-        }
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "夜潛",
-          "description": "專業導潛帶領的夜潛活動"
-        }
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Product",
-          "name": "潛水背包房",
-          "description": "提供潛水者住宿服務"
-        }
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "潛水課程與服務",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "PADI 潛水課程",
+              "description": "包含開放水域潛水員、進階開放水域潛水員等認證課程"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "SDI 潛水課程",
+              "description": "國際認可的 SDI 水肺潛水認證課程"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "體驗潛水",
+              "description": "適合初學者的體驗潛水活動"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "岸潛 & 船潛",
+              "description": "東北角與墾丁岸潛、船潛活動"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "夜潛",
+              "description": "專業導潛帶領的夜潛活動"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Product",
+              "name": "潛水背包房",
+              "description": "提供潛水者住宿服務"
+            }
+          }
+        ]
       }
-    ]
-  },
-  "areaServed": [
-  {
-    "@type": "Place",
-    "name": "台灣東北角",
-    "alternateName": "Northeast Taiwan"
-  },
-  {
-    "@type": "Place",
-    "name": "台灣北部",
-    "alternateName": "Northern Taiwan"
-  },
-  {
-    "@type": "Place",
-    "name": "基隆",
-    "alternateName": "Keelung"
-  },
-  {
-    "@type": "Place",
-    "name": "台灣墾丁",
-    "alternateName": "Kenting Taiwan"
-  },
-  {
-    "@type": "Place",
-    "name": "台灣南部",
-    "alternateName": "Southern Taiwan"
-  }
-]
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://www.pure-dive.com/#keelung",
+      "name": "PURE DIVE 純潛水 基隆基地",
+      "url": "https://www.pure-dive.com",
+      "email": "puredive.ocean@gmail.com",
+      "image": "https://www.pure-dive.com/images/logo.png",
+      "parentOrganization": {
+        "@id": "https://www.pure-dive.com/#organization"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "正榮街59-1號",
+        "addressLocality": "基隆市",
+        "addressRegion": "台灣",
+        "postalCode": "202",
+        "addressCountry": "TW"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 25.1458656,
+        "longitude": 121.7621899
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "09:00",
+        "closes": "18:00"
+      },
+      "areaServed": [
+        {
+          "@type": "Place",
+          "name": "台灣東北角",
+          "alternateName": "Northeast Taiwan"
+        },
+        {
+          "@type": "Place",
+          "name": "台灣北部",
+          "alternateName": "Northern Taiwan"
+        },
+        {
+          "@type": "Place",
+          "name": "基隆",
+          "alternateName": "Keelung"
+        }
+      ]
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://www.pure-dive.com/#kenting",
+      "name": "PURE DIVE 純潛水 墾丁基地",
+      "url": "https://www.pure-dive.com",
+      "email": "puredive.ocean@gmail.com",
+      "image": "https://www.pure-dive.com/images/logo.png",
+      "parentOrganization": {
+        "@id": "https://www.pure-dive.com/#organization"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "大光路55-7號",
+        "addressLocality": "恆春鎮",
+        "addressRegion": "屏東縣",
+        "postalCode": "946",
+        "addressCountry": "TW"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 21.947113,
+        "longitude": 120.7369022
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "09:00",
+        "closes": "18:00"
+      },
+      "areaServed": [
+        {
+          "@type": "Place",
+          "name": "台灣墾丁",
+          "alternateName": "Kenting Taiwan"
+        },
+        {
+          "@type": "Place",
+          "name": "台灣南部",
+          "alternateName": "Southern Taiwan"
+        }
+      ]
+    }
+  ]
 }
 </script>
 	</head>
@@ -598,7 +681,6 @@
 								<li><a href="#work">玩潛水 | FUN DIVE</a></li>
 								<li><a href="#about">環境 | Environment</a></li>
 								<li><a href="#contact">聯絡我們 | Contact</a></li>
-								<!--<li><a href="#elements">Elements</a></li>-->
 							</ul>
 						</nav>
 					</header>
@@ -1292,7 +1374,7 @@
                             </div>
 							
 							<div class="google-map-container">
-								<<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3611.6983402682736!2d121.76210390000001!3d25.145887499999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x345d4f05969d7649%3A0x16d458135428b421!2z57SU5r2b5rC0UHVyZSBEaXZl772c5Z-66ZqG5Z-65Zyw!5e0!3m2!1szh-TW!2stw!4v1775566915282!5m2!1szh-TW!2stw" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+								<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3611.6983402682736!2d121.76210390000001!3d25.145887499999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x345d4f05969d7649%3A0x16d458135428b421!2z57SU5r2b5rC0UHVyZSBEaXZl772c5Z-66ZqG5Z-65Zyw!5e0!3m2!1szh-TW!2stw!4v1775566915282!5m2!1szh-TW!2stw" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
 							</div>
 
                             <div style="text-align: center; font-weight: bold; margin-bottom: 8px;">
@@ -1304,256 +1386,6 @@
 
 							
 						</article>
-
-						<!-- Elements -->
-							<article id="elements">
-								<h2 class="major">Elements</h2>
-
-								<section>
-									<h3 class="major">Text</h3>
-									<p>This is <b>bold</b> and this is <strong>strong</strong>. This is <i>italic</i> and this is <em>emphasized</em>.
-									This is <sup>superscript</sup> text and this is <sub>subscript</sub> text.
-									This is <u>underlined</u> and this is code: <code>for (;;) { ... }</code>. Finally, <a href="#">this is a link</a>.</p>
-									<hr />
-									<h2>Heading Level 2</h2>
-									<h3>Heading Level 3</h3>
-									<h4>Heading Level 4</h4>
-									<h5>Heading Level 5</h5>
-									<h6>Heading Level 6</h6>
-									<hr />
-									<h4>Blockquote</h4>
-									<blockquote>Fringilla nisl. Donec accumsan interdum nisi, quis tincidunt felis sagittis eget tempus euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan faucibus. Vestibulum ante ipsum primis in faucibus lorem ipsum dolor sit amet nullam adipiscing eu felis.</blockquote>
-									<h4>Preformatted</h4>
-									<pre><code>i = 0;
-
-while (!deck.isInOrder()) {
-    print 'Iteration ' + i;
-    deck.shuffle();
-    i++;
-}
-
-print 'It took ' + i + ' iterations to sort the deck.';</code></pre>
-								</section>
-
-								<section>
-									<h3 class="major">Lists</h3>
-
-									<h4>Unordered</h4>
-									<ul>
-										<li>Dolor pulvinar etiam.</li>
-										<li>Sagittis adipiscing.</li>
-										<li>Felis enim feugiat.</li>
-									</ul>
-
-									<h4>Alternate</h4>
-									<ul class="alt">
-										<li>Dolor pulvinar etiam.</li>
-										<li>Sagittis adipiscing.</li>
-										<li>Felis enim feugiat.</li>
-									</ul>
-
-									<h4>Ordered</h4>
-									<ol>
-										<li>Dolor pulvinar etiam.</li>
-										<li>Etiam vel felis viverra.</li>
-										<li>Felis enim feugiat.</li>
-										<li>Dolor pulvinar etiam.</li>
-										<li>Etiam vel felis lorem.</li>
-										<li>Felis enim et feugiat.</li>
-									</ol>
-									<h4>Icons</h4>
-									<ul class="icons">
-										<li><a href="#" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
-										<li><a href="#" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li> 
-										<li><a href="#" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
-										<li><a href="#" class="icon brands fa-github"><span class="label">Github</span></a></li>
-									</ul>
-
-									<h4>Actions</h4>
-									<ul class="actions">
-										<li><a href="#" class="button primary">Default</a></li>
-										<li><a href="#" class="button">Default</a></li>
-									</ul>
-									<ul class="actions">
-										<li><a href="#" class="button">Default</a></li>
-										<li><a href="#" class="button small">Small</a></li>
-									</ul>
-									<ul class="actions">
-										<li><a href="#" class="button primary icon solid fa-download">Icon</a></li>
-										<li><a href="#" class="button icon solid fa-download">Icon</a></li>
-									</ul>
-									<ul class="actions">
-										<li><span class="button primary disabled">Disabled</span></li>
-										<li><span class="button disabled">Disabled</span></li>
-									</ul>
-								</section>
-
-								<section>
-									<h3 class="major">Table</h3>
-									<h4>Default</h4>
-									<div class="table-wrapper">
-										<table>
-											<thead>
-												<tr>
-													<th>Name</th>
-													<th>Description</th>
-													<th>Price</th>
-												</tr>
-											</thead>
-											<tbody>
-												<tr>
-													<td>Item One</td>
-													<td>Ante turpis integer aliquet porttitor.</td>
-													<td>29.99</td>
-												</tr>
-												<tr>
-													<td>Item Two</td>
-													<td>Vis ac commodo adipiscing arcu aliquet.</td>
-													<td>19.99</td>
-												</tr>
-												<tr>
-													<td>Item Three</td>
-													<td> Morbi faucibus arcu accumsan lorem.</td>
-													<td>29.99</td>
-												</tr>
-												<tr>
-													<td>Item Four</td>
-													<td>Vitae integer tempus condimentum.</td>
-													<td>19.99</td>
-												</tr>
-												<tr>
-													<td>Item Five</td>
-													<td>Ante turpis integer aliquet porttitor.</td>
-													<td>29.99</td>
-												</tr>
-											</tbody>
-											<tfoot>
-												<tr>
-													<td colspan="2"></td>
-													<td>100.00</td>
-												</tr>
-											</tfoot>
-										</table>
-									</div>
-
-									<h4>Alternate</h4>
-									<div class="table-wrapper">
-										<table class="alt">
-											<thead>
-												<tr>
-													<th>Name</th>
-													<th>Description</th>
-													<th>Price</th>
-												</tr>
-											</thead>
-											<tbody>
-												<tr>
-													<td>Item One</td>
-													<td>Ante turpis integer aliquet porttitor.</td>
-													<td>29.99</td>
-												</tr>
-												<tr>
-													<td>Item Two</td>
-													<td>Vis ac commodo adipiscing arcu aliquet.</td>
-													<td>19.99</td>
-												</tr>
-												<tr>
-													<td>Item Three</td>
-													<td> Morbi faucibus arcu accumsan lorem.</td>
-													<td>29.99</td>
-												</tr>
-												<tr>
-													<td>Item Four</td>
-													<td>Vitae integer tempus condimentum.</td>
-													<td>19.99</td>
-												</tr>
-												<tr>
-													<td>Item Five</td>
-													<td>Ante turpis integer aliquet porttitor.</td>
-													<td>29.99</td>
-												</tr>
-											</tbody>
-											<tfoot>
-												<tr>
-													<td colspan="2"></td>
-													<td>100.00</td>
-												</tr>
-											</tfoot>
-										</table>
-									</div>
-								</section>
-
-								<section>
-									<h3 class="major">Buttons</h3>
-									<ul class="actions">
-										<li><a href="#" class="button primary">Primary</a></li>
-										<li><a href="#" class="button">Default</a></li>
-									</ul>
-									<ul class="actions">
-										<li><a href="#" class="button">Default</a></li>
-										<li><a href="#" class="button small">Small</a></li>
-									</ul>
-									<ul class="actions">
-										<li><a href="#" class="button primary icon solid fa-download">Icon</a></li>
-										<li><a href="#" class="button icon solid fa-download">Icon</a></li>
-									</ul>
-									<ul class="actions">
-										<li><span class="button primary disabled">Disabled</span></li>
-										<li><span class="button disabled">Disabled</span></li>
-									</ul>
-								</section>
-
-								<section>
-									<h3 class="major">Form</h3>
-									<form method="post" action="#">
-										<div class="fields">
-											<div class="field half">
-												<label for="demo-name">Name</label>
-												<input type="text" name="demo-name" id="demo-name" value="" placeholder="Jane Doe" />
-											</div>
-											<div class="field half">
-												<label for="demo-email">Email</label>
-												<input type="email" name="demo-email" id="demo-email" value="" placeholder="jane@untitled.tld" />
-											</div>
-											<div class="field">
-												<label for="demo-category">Category</label>
-												<select name="demo-category" id="demo-category">
-													<option value="">-</option>
-													<option value="1">Manufacturing</option>
-													<option value="1">Shipping</option>
-													<option value="1">Administration</option>
-													<option value="1">Human Resources</option>
-												</select>
-											</div>
-											<div class="field half">
-												<input type="radio" id="demo-priority-low" name="demo-priority" checked>
-												<label for="demo-priority-low">Low</label>
-											</div>
-											<div class="field half">
-												<input type="radio" id="demo-priority-high" name="demo-priority">
-												<label for="demo-priority-high">High</label>
-											</div>
-											<div class="field half">
-												<input type="checkbox" id="demo-copy" name="demo-copy">
-												<label for="demo-copy">Email me a copy</label>
-											</div>
-											<div class="field half">
-												<input type="checkbox" id="demo-human" name="demo-human" checked>
-												<label for="demo-human">Not a robot</label>
-											</div>
-											<div class="field">
-												<label for="demo-message">Message</label>
-												<textarea name="demo-message" id="demo-message" placeholder="Enter your message" rows="6"></textarea>
-											</div>
-										</div>
-										<ul class="actions">
-											<li><input type="submit" value="Send Message" class="primary" /></li>
-											<li><input type="reset" value="Reset" /></li>
-										</ul>
-									</form>
-								</section>
-
-							</article>
 
 					</div>
 
