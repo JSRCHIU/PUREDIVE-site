@@ -48,15 +48,21 @@
   });
   var still = window.matchMedia('(prefers-reduced-motion:reduce)');
   var vids = [].slice.call(document.querySelectorAll('.strip video'));
-  function play(v) { v.muted = true; var p = v.play(); if (p) p.catch(function () { v.controls = true; }); }
+  function want(v) { return v.dataset.see && !v.dataset.stop && !still.matches && !document.hidden; }
+  function play(v) { v.muted = true; var p = v.play(); if (p) p.catch(function () {}); }
+  function again() { vids.forEach(function (v) { if (v.paused && want(v)) play(v); }); }
   if (vids.length && 'IntersectionObserver' in window) {
     var eye = new IntersectionObserver(function (es) {
       es.forEach(function (e) {
         var v = e.target;
-        if (e.isIntersecting && !v.dataset.stop && !still.matches) play(v); else v.pause();
+        if (e.isIntersecting) v.dataset.see = 1; else delete v.dataset.see;
+        if (want(v)) play(v); else v.pause();
       });
     }, { threshold: .4 });
-    vids.forEach(function (v) { eye.observe(v); });
+    vids.forEach(function (v) { eye.observe(v); v.addEventListener('canplay', again); });
+    document.addEventListener('visibilitychange', again);
+    window.addEventListener('pageshow', again);
+    document.addEventListener('touchend', again, { passive: true });
   }
   vids.forEach(function (v) {
     if (still.matches) v.controls = true;
