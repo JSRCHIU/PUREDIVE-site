@@ -355,4 +355,6 @@ html[data-lang=en] .doo.bed{left:196px}
 .back .home.on .lit{animation:neon 2.2s .2s linear forwards,lgoff 2s 5.1s ease-in-out forwards}
 }
 @media(min-width:761px){.open .fa{bottom:auto;max-height:100%;box-sizing:border-box}.open .fa>div{min-height:0}.open .art{margin-top:0;padding-top:36px}.open .art svg{margin-top:calc(var(--t,0)*-1px)}
-.qa section:nth-child(1){--t:40}.qa section:nth-child(2){--t:38}.qa section:nth-child(3){--t:36}.qa section:nth-child(4){--t:7}.qa section:nth-child(5){--t:18}.qa section:nth-child(6){--t:31}.qa section:nth-child(7){--t:38}.qa section:nth-child(8){--t:18}.qa section:nth-child(9){--t:33}.qa section:nth-child(10){--t:45}.qa section:nth-child(11){--t:31}.qa section:nth-child(12){--t:23}.qa section:nth-child(13){--t:30}}
+}
+.qa section:nth-child(1){--t:40}.qa section:nth-child(2){--t:38}.qa section:nth-child(3){--t:36}.qa section:nth-child(4){--t:7}.qa section:nth-child(5){--t:18}.qa section:nth-child(6){--t:31}.qa section:nth-child(7){--t:38}.qa section:nth-child(8){--t:18}.qa section:nth-child(9){--t:33}.qa section:nth-child(10){--t:45}.qa section:nth-child(11){--t:31}.qa section:nth-child(12){--t:23}.qa section:nth-child(13){--t:30}
+@media(max-width:760px){.open .art svg{margin-top:calc(var(--t,0)*-.611px)}}
